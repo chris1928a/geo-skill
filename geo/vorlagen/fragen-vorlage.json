@@ -1,0 +1,45 @@
+{
+ "_hinweis": "Nach daten/firmen/<firma>.json kopieren und ausfüllen. Felder erklärt references/03-ablauf-im-detail.md, Abschnitt 5. Zeilen mit _ dürfen weg.",
+ "firma": "Beispiel GmbH",
+ "marken": [
+  {
+   "id": "b",
+   "name": "Beispiel GmbH",
+   "namen": ["Beispiel GmbH", "Beispielfirma"],
+   "personen": ["Vorname Nachname"],
+   "domains": ["beispiel.example"],
+   "eigene_kanaele": [],
+   "nicht_gemeint": [],
+   "google": "hl=de&gl=de"
+  }
+ ],
+ "anbieter": ["Wettbewerber A", "Wettbewerber B"],
+ "fragen": [
+  {"id": "K1", "typ": "kauf", "kern": 1, "text": "Frage nach einem Anbieter in Käuferworten", "herkunft": "Gespräch, Suchdaten oder Annahme"},
+  {"id": "K2", "typ": "kauf", "kern": 1, "text": "...", "herkunft": ""},
+  {"id": "K3", "typ": "kosten", "kern": 1, "text": "...", "herkunft": ""},
+  {"id": "K4", "typ": "vergleich", "kern": 1, "text": "...", "herkunft": ""},
+  {"id": "K5", "typ": "einwand", "kern": 1, "text": "...", "herkunft": ""},
+  {"id": "K6", "typ": "ratgeber", "kern": 1, "text": "...", "herkunft": ""},
+  {"id": "R1", "typ": "kauf", "kern": 0, "text": "Reserve, falls eine Kernfrage in den Proben ohne Quellen bleibt", "herkunft": ""},
+  {"id": "M1", "typ": "marke", "text": "Was macht Beispiel GmbH?"},
+  {"id": "M2", "typ": "marke", "text": "Welche Erfahrungen gibt es mit Beispiel GmbH?"},
+  {"id": "M3", "typ": "marke", "text": "Was kostet Beispiel GmbH?"}
+ ],
+ "messungen": [
+  {
+   "id": "JJJJ-MM-null",
+   "datum": "JJJJ-MM-TT",
+   "laeufe": "anwendungen/rohdaten/<firma>/messung/laeufe.json",
+   "soll": {"kern": {"c": 8, "g": 8}, "marke": {"c": 2, "g": 2}},
+   "fragen_mit_seite": ["K1", "K2"],
+   "systeme": {
+    "c": {"bedingungen": "abgemeldet, Weboberfläche, Standort, VPN", "luecke": "noch nicht gemessen"},
+    "g": {"bedingungen": "abgemeldet, Weboberfläche, Standort, VPN", "luecke": "noch nicht gemessen"}
+   },
+   "ausgeschlossen": {},
+   "hinweise": {},
+   "bewertung": {}
+  }
+ ]
+}
